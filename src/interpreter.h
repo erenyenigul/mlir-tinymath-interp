@@ -7,7 +7,7 @@
 
 class Interpreter final {
     private:
-        llvm::DenseMap<mlir::Value, int> env;
+        llvm::DenseMap<mlir::Value, double> env;
 
         inline mlir::LogicalResult evaluateOperation(mlir::Operation *op) {
             auto name = op->getName().getStringRef();
